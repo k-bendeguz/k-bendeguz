@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Bendeguz 👋
 
-<!--
-**k-bendeguz/k-bendeguz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer interested in building useful projects, learning new technologies, and continuously improving my craft.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Always learning and exploring new ideas
+- 🛠️ Interested in turning problems into practical solutions
+- 🤝 Open to collaboration and feedback
+
+## GitHub
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=k-bendeguz&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=k-bendeguz&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</p>
+
+## Let's connect
+
+Add your preferred portfolio, LinkedIn, email, or social links here.
